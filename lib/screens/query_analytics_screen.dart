@@ -66,7 +66,7 @@ class _QueryAnalyticsScreenState extends State<QueryAnalyticsScreen> {
   }
 
   void _handleGoButton() {
-    // Simulate data refresh
+
     setState(() {
       _generateDummyData();
     });
